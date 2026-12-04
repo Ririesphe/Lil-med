@@ -13352,7 +13352,7 @@
   },
   {
    "id": "BC-N06",
-   "name": "Eclipse Safety Needle 21G/1.25 BOX/48",
+   "name": "Eclipse Safety Needles",
    "model": "BC-N06",
    "category": "blood-collection-tubes-needles",
    "categoryName": "Blood Collection Tubes & Needles",
@@ -13367,9 +13367,10 @@
     "Product": "Safety Blood Collection Set",
     "Type": "Blood collection needles for single use",
     "Sterility": "Sterile EO",
-    "Markings": "CE 0123, non-pyrogenic"
+    "Markings": "CE 0123, non-pyrogenic",
+    "Sizes": "Eclipse Safety needle 21G/1.25 BOX/48"
    },
-   "image": "/blood-collection/needles/Vacu_Lab_Safety_Blood_Collection_Needles.jpg?v=r"
+   "image": "/product-photos/eclipse-safety-needles.png"
   },
   {
    "id": "BC-N07",

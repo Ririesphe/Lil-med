@@ -140,30 +140,21 @@ export const categorySubcategories: Record<string, SubcategoryInfo[]> = {
     {
       name: "Laboratory Bottle Consumables",
       blurb: "Gongdong bottle, vial and glassware consumables.",
-      related: [
-        { label: "Autosampler Vials", category: "Autosampler Vials & Headspace Vials" },
-        { label: "Micro Vials", category: "Micro Vials & Inserts" },
-        { label: "EPA VOA", category: "EPA VOA & TOC Vials" },
-      ],
+      related: [{ label: "Vials", category: "Vials" }],
     },
     {
       name: "Laboratory Glass Consumables",
       blurb: "Microscope slides, cover glass, counting chambers and glass test tubes.",
     },
   ],
-  "Autosampler Vials & Headspace Vials": [
+  Vials: [
     { name: "HPLC & GC Autosampler Vials", blurb: "Screw, crimp and snap-ring 2ml vials, caps and septa." },
     { name: "Headspace Vials & Caps", blurb: "6ml, 10ml and 20ml headspace vials with magnetic caps." },
-  ],
-  "EPA VOA & TOC Vials": [
     { name: "EPA & TOC Vials", blurb: "VOA, TOC and purge-and-trap vials with 24-400 / 15-425 caps." },
+    { name: "Micro Vials & Inserts", blurb: "0.3ml and 1ml micro and shell vials, and 150 – 300µl glass inserts." },
   ],
   "Culture Tubes": [
     { name: "Culture & Test Tubes", blurb: "COD digestion, sample cells and screw-cap culture tubes." },
-  ],
-  "Micro Vials & Inserts": [
-    { name: "Micro Vials", blurb: "0.3ml and 1ml micro and shell vials with integrated inserts." },
-    { name: "Vial Inserts", blurb: "150 – 300µl flat, conical and polymer-foot glass inserts." },
   ],
   "Reagent Bottles": [
     { name: "GL45 Reagent Bottles", blurb: "Borosilicate 3.3 clear and amber media bottles, 100 – 1000ml." },
@@ -233,6 +224,17 @@ export const categorySubcategories: Record<string, SubcategoryInfo[]> = {
   ],
 };
 
+
+/** Old category / sub-category names (bookmarks, shared links) that now live under "Vials". */
+export const categoryAliases: Record<string, string> = {
+  "Autosampler Vials & Headspace Vials": "Vials",
+  "Micro Vials & Inserts": "Vials",
+  "EPA VOA & TOC Vials": "Vials",
+};
+export const subcategoryAliases: Record<string, string> = {
+  "Micro Vials": "Micro Vials & Inserts",
+  "Vial Inserts": "Micro Vials & Inserts",
+};
 
 export function subcategoriesFor(categoryName: string): SubcategoryInfo[] {
   return categorySubcategories[categoryName] || [];

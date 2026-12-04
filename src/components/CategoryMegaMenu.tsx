@@ -32,9 +32,7 @@ export default function CategoryMegaMenu({
   // Column 1: Laboratory Consumables, Vials & Glassware
   const col1Categories = [
     "Laboratory Products",
-    "Autosampler Vials & Headspace Vials",
-    "Micro Vials & Inserts",
-    "EPA VOA & TOC Vials",
+    "Vials",
     "Culture Tubes",
     "Reagent Bottles",
   ];

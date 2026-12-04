@@ -64,9 +64,7 @@ export default function CategoryDropdown({ onNavigate }: CategoryDropdownProps) 
   // Col 5: Cleaning Products & Equipment + Quick Links
   const col1Categories = [
     "Laboratory Products",
-    "Autosampler Vials & Headspace Vials",
-    "Micro Vials & Inserts",
-    "EPA VOA & TOC Vials",
+    "Vials",
     "Culture Tubes",
     "Reagent Bottles",
   ];

@@ -6,6 +6,8 @@ import {
   products as LOCAL,
   formatZAR,
   type Product,
+  categoryAliases,
+  subcategoryAliases,
 } from "../data/products";
 import { useCart } from "../context/CartContext";
 import { useLiveProducts } from "../hooks/useProducts";
@@ -67,9 +69,9 @@ export default function Products() {
 
   useEffect(() => {
     const p = params.get("category");
-    if (p) setCategory(p);
+    if (p) setCategory(categoryAliases[p] || p);
     const s = params.get("sub");
-    setSubCat(s || "All");
+    setSubCat(s ? subcategoryAliases[s] || s : "All");
   }, [params]);
 
   // A new search or filter starts from the top of the list (but not on the

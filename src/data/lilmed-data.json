@@ -13392,6 +13392,25 @@
     "Pack": "100 per box"
    },
    "image": "/blood-collection/needles/Hypodermic_Needles_Pink_Box_18G_Label.jpg?v=r"
+  },
+  {
+   "id": 300,
+   "price": "Request Quote",
+   "galleryImages": [],
+   "name": "Hypodermic Needles",
+   "model": "",
+   "category": "blood-collection-tubes-needles",
+   "categoryName": "Blood Collection Tubes & Needles",
+   "description": "Sterile single-use hypodermic needles with colour-coded hubs, available in a range of gauges and lengths.",
+   "image": "hypodermic-needles.png",
+   "imageFolder": "product-photos",
+   "featured": false,
+   "minOrder": "1 box",
+   "productSubcategory": "blood-collection-needles",
+   "productSubcategoryName": "Blood Collection Needles",
+   "specifications": {
+    "Sizes": "NEEDLE HYPODERMIC (15G X 38MM) 100/Box\nHYPODERMIC NEEDLE 25G X 0.625'' 100/Box\nNEEDLE HYPODERMIC (1.25 X 38MM) 100/Box\nNEEDLE HYPODERMIC 20G X 1 INCH (0.80 X 25MM)\nNEEDLE HYPODERMIC 21G X15 INCH (0.8X40MM) 100/Box\nNEEDLE HYPODERMIC 22G X 1.25 INCH (0.70 X 32MM) 100/Box\nNEEDLE HYPODERMIC 22G X 1 INCH (0.70 X 19MM) 100/Box\nNEEDLE HYPODERMIC 23G X 1 INCH (0.60 X 25MM) 100/Box\nNIPRO HYPODERMIC NEEDLES 26G X 1.50 (0.45MM X 13MM) 100/Box"
+   }
   }
  ],
  "categories": [

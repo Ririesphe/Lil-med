@@ -13188,28 +13188,6 @@
    "image": "/blood-collection/tubes/VAC_5mL_SST_Gold_Serum_Gel_Box_100.jpg?v=r"
   },
   {
-   "id": "BC-N02",
-   "name": "HYPODERMIC NEEDLE 25G X 0.625 INCH 100/Box",
-   "model": "BC-N02",
-   "category": "blood-collection-tubes-needles",
-   "categoryName": "Blood Collection Tubes & Needles",
-   "productSubcategory": "blood-collection-needles",
-   "productSubcategoryName": "Blood Collection Needles",
-   "price": "Request Quote",
-   "minOrder": "100/box",
-   "description": "SURGI PLUS hypodermic needle, 25G x 5/8 inch (0.625 inch, 0.5 x 16mm), Luer lock, 100 per box.",
-   "longDescription": "The yellow SURGI PLUS carton is labelled 25G x 5/8 inch, 0.5 x 16mm, 100 pieces. Five-eighths of an inch is 0.625 inch. The carton does not say 30G.",
-   "specifications": {
-    "Brand": "SURGI PLUS",
-    "Gauge": "25G",
-    "Length": "5/8 inch (0.625 inch) / 16 mm",
-    "Diameter": "0.5 mm",
-    "Hub": "Luer lock",
-    "Pack": "100 per box"
-   },
-   "image": "/blood-collection/needles/Hypodermic_Needles_Yellow_Box_25G_Label.jpg?v=r"
-  },
-  {
    "id": "BC-N03",
    "name": "NEEDLE HYPODERMIC 20G X 1 INCH 100/Box",
    "model": "BC-N03",

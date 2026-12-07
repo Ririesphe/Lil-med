@@ -5790,24 +5790,6 @@
    "productFolderImage": true
   },
   {
-   "id": 258,
-   "name": "Sterile Hypodermic Needles 23G",
-   "model": "LM-B2-258",
-   "category": "medical-equipments",
-   "categoryName": "Medical Equipments",
-   "price": "Request Quote",
-   "description": "Medical-grade 23G (0.6 mm) sterile hypodermic needle with a fine stainless-steel cannula, available in 25 mm (1\") and 38 mm (1.5\") lengths. Internationally colour-coded blue and universally compatible with both Luer Lock and Luer Slip syringes.",
-   "image": "sterile-hypodermic-needles-23g.jpg",
-   "featured": false,
-   "imageFolder": "batch2",
-   "galleryImages": [],
-   "sourceCategory": "medical-equipments",
-   "productSubcategory": "hypodermic-products",
-   "productSubcategoryName": "Hypodermic Products",
-   "usedFor": "Injections and fluid extraction in clinics, pharmacies and veterinary practices.",
-   "minOrder": "1 unit"
-  },
-  {
    "id": 259,
    "name": "Gauze Swabs",
    "model": "LM-B2-259",
@@ -5847,24 +5829,6 @@
    "minOrder": "1 unit"
   },
   {
-   "id": 261,
-   "name": "Sterile 21-Gauge Green Hypodermic Needle",
-   "model": "LM-B2-261",
-   "category": "medical-equipments",
-   "categoryName": "Medical Equipments",
-   "price": "Request Quote",
-   "description": "Sterile 21G needle (approx. 0.80 mm outer diameter) in 25 mm and 38/40 mm lengths. Ethylene-oxide sterilised, non-pyrogenic, single use, latex-free, with a universal Luer Lock / Luer Slip polypropylene hub.",
-   "image": "sterile-hypodermic-needle-21g.jpg",
-   "featured": false,
-   "imageFolder": "batch2",
-   "galleryImages": [],
-   "sourceCategory": "medical-equipments",
-   "productSubcategory": "hypodermic-products",
-   "productSubcategoryName": "Hypodermic Products",
-   "usedFor": "Routine venipuncture and intramuscular injections.",
-   "minOrder": "1 unit"
-  },
-  {
    "id": 262,
    "name": "Golden Hands Nitrile Gloves - Blue",
    "model": "LM-B2-262",
@@ -5880,24 +5844,6 @@
    "productSubcategory": "surgical-medical-disposables",
    "productSubcategoryName": "Surgical & Medical Disposables",
    "usedFor": "Medical, laboratory, food handling and industrial use.",
-   "minOrder": "1 unit"
-  },
-  {
-   "id": 263,
-   "name": "20G x 1\" Disposable Needle",
-   "model": "LM-B2-263",
-   "category": "medical-equipments",
-   "categoryName": "Medical Equipments",
-   "price": "Request Quote",
-   "description": "Sterile single-use hypodermic needle, 20G (approx. 0.9 mm) x 1 inch (25 mm), with a yellow standardised hub, surgical-grade stainless steel cannula and polypropylene hub. Individually blister-packed and ethylene-oxide sterilised.",
-   "image": "disposable-needle-20g.jpg",
-   "featured": false,
-   "imageFolder": "batch2",
-   "galleryImages": [],
-   "sourceCategory": "medical-equipments",
-   "productSubcategory": "hypodermic-products",
-   "productSubcategoryName": "Hypodermic Products",
-   "usedFor": "Blood draws, rapid fluid administration and high-viscosity injections.",
    "minOrder": "1 unit"
   },
   {
@@ -13240,28 +13186,6 @@
     "Pack": "100 per box"
    },
    "image": "/blood-collection/tubes/VAC_5mL_SST_Gold_Serum_Gel_Box_100.jpg?v=r"
-  },
-  {
-   "id": "BC-N01",
-   "name": "21G GREEN NEEDLE BX 100 (21G x 1.5 INCH / 0.8 x 40MM)",
-   "model": "NED1HPD05",
-   "category": "blood-collection-tubes-needles",
-   "categoryName": "Blood Collection Tubes & Needles",
-   "productSubcategory": "blood-collection-needles",
-   "productSubcategoryName": "Blood Collection Needles",
-   "price": "Request Quote",
-   "minOrder": "100/box",
-   "description": "LYSA hypodermic needle, 21G x 1.5 inch (0.8 x 40mm), green box, product code NED1HPD05, 100 per box.",
-   "longDescription": "One carton covers both requested lines: 21G green needle, box of 100, and hypodermic needle 21G x 1.5 inch (0.8 x 40mm), 100 per box. The LYSA label reads 21G x 1.5 inch | 0.8 x 40mm, quantity 100, code NED1HPD05.",
-   "specifications": {
-    "Brand": "LYSA",
-    "Product code": "NED1HPD05",
-    "Gauge": "21G",
-    "Length": "1.5 inch / 40 mm",
-    "Diameter": "0.8 mm",
-    "Pack": "100 per box"
-   },
-   "image": "/blood-collection/needles/Hypodermic_Needles_Green_Box_21G_Visible_Label.jpg?v=r"
   },
   {
    "id": "BC-N02",

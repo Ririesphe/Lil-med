@@ -13252,29 +13252,6 @@
    "image": "/blood-collection/needles/Hypodermic_Needles_22G_Shown_With_Box.jpg?v=r"
   },
   {
-   "id": "BC-N05",
-   "name": "Medi Star Hypodermic Needle 22Gx32mm Black",
-   "model": "BC-N05",
-   "category": "blood-collection-tubes-needles",
-   "categoryName": "Blood Collection Tubes & Needles",
-   "productSubcategory": "blood-collection-needles",
-   "productSubcategoryName": "Blood Collection Needles",
-   "price": "Request Quote",
-   "minOrder": "1 box",
-   "description": "Medi Star Hypodermic Needle, 22Gx32mm Black. Non-toxic, non-pyrogenic. Sterile EO.",
-   "longDescription": "The carton reads: Medi Star. Hypodermic Needle. NON-TOXIC, NON-PYROGENIC. 22Gx32mm Black. STERILE EO. CE 0197. ISO13485: 2016.",
-   "specifications": {
-    "Brand": "Medi Star",
-    "Product": "Hypodermic Needle",
-    "Size": "22G x 32mm",
-    "Hub": "Black",
-    "Material note": "Non-toxic, non-pyrogenic",
-    "Sterility": "Sterile EO",
-    "Markings": "CE 0197, ISO13485: 2016"
-   },
-   "image": "/blood-collection/needles/Hypodermic_Needles_White_Box_22Gx32mm.jpg?v=r"
-  },
-  {
    "id": "BC-N06",
    "name": "Eclipse Safety Needles",
    "model": "BC-N06",

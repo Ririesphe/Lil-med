@@ -3876,27 +3876,6 @@
    "productSubcategoryName": "Blood Collection Tubes"
   },
   {
-   "id": 168,
-   "price": "Request Quote",
-   "galleryImages": [],
-   "name": "Disposable Vacuum Blood Collection Tube (Regular Tube)",
-   "model": "B1-023",
-   "category": "blood-collection-tubes-needles",
-   "categoryName": "Blood Collection Tubes & Needles",
-   "pdfCategory": "Blood Collection Tubes",
-   "sourcePdf": "LILMED.pdf",
-   "description": "Disposable Vacuum Blood Collection Tube (Regular Tube) for collection, transport, and processing of blood specimens in laboratory and clinical testing workflows.",
-   "image": "laboratory-pipette-sample-tube-consumables.jpg",
-   "imageFolder": "imgs",
-   "featured": false,
-   "minOrder": "1 pack",
-   "usedFor": "Laboratory sample collection, preparation, handling, storage, and diagnostic workflows.",
-   "batch1Product": true,
-   "sourceCategory": "laboratory",
-   "productSubcategory": "blood-collection-tubes",
-   "productSubcategoryName": "Blood Collection Tubes"
-  },
-  {
    "id": 170,
    "price": "Request Quote",
    "galleryImages": [],

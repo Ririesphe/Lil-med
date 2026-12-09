@@ -5979,24 +5979,6 @@
    "minOrder": "1 unit"
   },
   {
-   "id": 283,
-   "name": "Surgical Blade Size 24 (100/Box)",
-   "model": "LM-B2-283",
-   "category": "medical-equipments",
-   "categoryName": "Medical Equipments",
-   "price": "Request Quote",
-   "description": "No. 24 surgical blade with a large semi-circular curved cutting edge, supplied in boxes of 100 sterile, individually foil-wrapped units with anti-corrosion paper. Carbon steel or stainless steel, gamma/Cobalt-60 sterilised. Fits scalpel handles No. 4, 4L and 6B.",
-   "image": "surgical-blade-size-24.jpg",
-   "featured": false,
-   "imageFolder": "batch2",
-   "galleryImages": [],
-   "sourceCategory": "medical-equipments",
-   "productSubcategory": "surgical-products",
-   "productSubcategoryName": "Surgical Products",
-   "usedFor": "Long incisions and post-mortem procedures.",
-   "minOrder": "1 unit"
-  },
-  {
    "id": 284,
    "name": "Timer Jumbo Up/Down 4 Channel",
    "model": "LM-B2-284",

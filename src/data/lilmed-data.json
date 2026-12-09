@@ -55,24 +55,6 @@
    "productSubcategoryName": "Hypodermic Products"
   },
   {
-   "id": 8,
-   "name": "Nitrile Exam Gloves - Blue",
-   "model": "NG-001",
-   "category": "medical-equipments",
-   "categoryName": "Medical Equipments",
-   "price": "Request Quote",
-   "description": "Powder-free nitrile examination gloves. Box of 100 units.",
-   "image": "blue-nitrile-disposable-surgical-gloves.jpg",
-   "featured": true,
-   "imageFolder": "imgs",
-   "galleryImages": [],
-   "sourceCategory": "surgical",
-   "usedFor": "General surgical, examination, and protective disposable-use procedures.",
-   "minOrder": "10 units",
-   "productSubcategory": "surgical-products",
-   "productSubcategoryName": "Surgical Products"
-  },
-  {
    "id": 9,
    "name": "Surgical Masks - 3-Ply",
    "model": "SM-001",

@@ -5925,24 +5925,6 @@
    "minOrder": "1 unit"
   },
   {
-   "id": 276,
-   "name": "Pipette PIPETMAN Neo P100N",
-   "model": "LM-B2-276",
-   "category": "laboratory-equipments",
-   "categoryName": "Laboratory Equipments",
-   "price": "Request Quote",
-   "description": "Manual single-channel air-displacement micropipette covering 10-100 uL (other ranges available: 1-10 uL, 2-20 uL, 100-1000 uL). Redesigned springs reduce pipetting force by up to 50%, PVDF handle resists chemicals, stainless steel tip ejector, colour-coded push-button. Exceeds ISO 8655.",
-   "image": "pipette-pipetman-neo-p100n.jpg",
-   "featured": false,
-   "imageFolder": "batch2",
-   "galleryImages": [],
-   "sourceCategory": "laboratory-equipments",
-   "productSubcategory": "laboratory-instruments-accessories",
-   "productSubcategoryName": "Laboratory Instruments & Accessories",
-   "usedFor": "Precise and accurate laboratory liquid transfers.",
-   "minOrder": "1 unit"
-  },
-  {
    "id": 277,
    "name": "Disposable Lab Coat, Waterproof Chemical Resistant (10s)",
    "model": "LM-B2-277",
@@ -5958,24 +5940,6 @@
    "productSubcategory": "laboratory-plastic-consumables",
    "productSubcategoryName": "Laboratory Plastic Consumables",
    "usedFor": "Protection against dry particles, dust and minor liquid splashes in medical, food and chemical environments.",
-   "minOrder": "1 unit"
-  },
-  {
-   "id": 278,
-   "name": "Sediplast Tubes + Pipettes (1000/Box)",
-   "model": "LM-B2-278",
-   "category": "laboratory-products",
-   "categoryName": "Laboratory Products",
-   "price": "Request Quote",
-   "description": "Closed disposable ESR testing system using the Westergren method. Each unit comprises a reservoir tube pre-filled with 0.2 mL of 3.8% sodium citrate and a graduated pipette that auto-zeros the blood column on insertion, with a pierceable diaphragm for a hermetic, aerosol-free seal. 1,000 per box.",
-   "image": "sediplast-tubes-pipettes.jpg",
-   "featured": false,
-   "imageFolder": "batch2",
-   "galleryImages": [],
-   "sourceCategory": "laboratory-products",
-   "productSubcategory": "laboratory-plastic-consumables",
-   "productSubcategoryName": "Laboratory Plastic Consumables",
-   "usedFor": "Accurate, safe erythrocyte sedimentation rate (ESR) testing at scale.",
    "minOrder": "1 unit"
   },
   {

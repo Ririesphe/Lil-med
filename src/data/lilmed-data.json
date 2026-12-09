@@ -4439,27 +4439,6 @@
    "productSubcategoryName": "Laboratory Plastic Consumables"
   },
   {
-   "id": 202,
-   "price": "Request Quote",
-   "galleryImages": [],
-   "name": "SYRINGE 10ml 100/Box",
-   "model": "B1-058",
-   "category": "medical-equipments",
-   "categoryName": "Medical Equipments",
-   "pdfCategory": "Hypodermic Products",
-   "sourcePdf": "LILMED.pdf",
-   "description": "SYRINGE 10ml 100/Box for clinical fluid administration, transfer, and procedural healthcare workflows.",
-   "image": "medical-hypodermic-syringes-needles.jpg",
-   "imageFolder": "imgs",
-   "featured": false,
-   "minOrder": "1 pack",
-   "usedFor": "Clinical sampling, injection, aspiration, or fluid handling workflows.",
-   "batch1Product": true,
-   "sourceCategory": "hypodermic",
-   "productSubcategory": "hypodermic-products",
-   "productSubcategoryName": "Hypodermic Products"
-  },
-  {
    "id": 203,
    "price": "Request Quote",
    "galleryImages": [],

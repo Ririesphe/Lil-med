@@ -90,7 +90,7 @@ export const productImageOverrides: Record<string, string> = {
   "168": publicImage("/blood-collection/legacy/regular-tube.jpg?v=r"),
   "170": batchOne("FIRST AID BOX INCLUDING CONTENTS.jpg"),
   "173": batchOne("Glass Test Tube .png"),
-  "175": batchOne("LOOPS INNOCULATING 10UL DISPOSABLE ( 50 packs of 20 ) box_1000.jpg"),
+  "175": publicImage("/product-photos/inoculation-loop.png"), // new loop photo (replaces old packaging photo)
   "176": batchOne("Micro Blood Collection Tubes .jpg"),
   "180": batchOne("PACKAGING TAPE, 48mm X 50m.jpg"),
   "181": publicImage("/generated/ph-eyewash-station.jpg"),

@@ -5871,24 +5871,6 @@
    "minOrder": "1 unit"
   },
   {
-   "id": 272,
-   "name": "Tube Capillary PLN VL 100",
-   "model": "LM-B2-272",
-   "category": "laboratory-products",
-   "categoryName": "Laboratory Products",
-   "price": "Request Quote",
-   "description": "Narrow plain (untreated, no anticoagulant) capillary tubes that draw approx. 70 uL by capillary action. Borosilicate or soda-lime glass construction, supplied in vials of 100 tubes.",
-   "image": "tube-capillary-pln-vl-100.jpg",
-   "featured": false,
-   "imageFolder": "batch2",
-   "galleryImages": [],
-   "sourceCategory": "laboratory-products",
-   "productSubcategory": "laboratory-bottle-consumables",
-   "productSubcategoryName": "Laboratory Bottle Consumables",
-   "usedFor": "Micro-hematocrit tests, finger/heel-stick collection and small-volume transfers.",
-   "minOrder": "1 unit"
-  },
-  {
    "id": 273,
    "name": "Forcep BL/BL Stainless Steel 150mm - Qty 11",
    "model": "LM-B2-273",

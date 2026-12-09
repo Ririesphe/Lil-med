@@ -5925,24 +5925,6 @@
    "minOrder": "1 unit"
   },
   {
-   "id": 277,
-   "name": "Disposable Lab Coat, Waterproof Chemical Resistant (10s)",
-   "model": "LM-B2-277",
-   "category": "laboratory-products",
-   "categoryName": "Laboratory Products",
-   "price": "Request Quote",
-   "description": "Single-use protective garment in lightweight fluid-repellent non-woven spunbond polypropylene or PE-coated fabric. Breathable, with front closure, long sleeves and elasticated or open cuffs. Packed in sets of 10.",
-   "image": "disposable-lab-coat.jpg",
-   "featured": false,
-   "imageFolder": "batch2",
-   "galleryImages": [],
-   "sourceCategory": "laboratory-products",
-   "productSubcategory": "laboratory-plastic-consumables",
-   "productSubcategoryName": "Laboratory Plastic Consumables",
-   "usedFor": "Protection against dry particles, dust and minor liquid splashes in medical, food and chemical environments.",
-   "minOrder": "1 unit"
-  },
-  {
    "id": 279,
    "name": "Cotton Wool Balls (500gm)",
    "model": "LM-B2-279",
